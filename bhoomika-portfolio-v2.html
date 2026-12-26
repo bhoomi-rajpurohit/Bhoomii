@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bhoomika Rajpurohit, Software Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Bhoomika Rajpurohit, software engineer. A dark gradient, minimal one-page site with navigation, a changeable portrait, skills, biodata, a downloadable résumé and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0d1f;--fg:#f4f5fb;--mute:#aab0c6;--line:#2c3150;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font:400 1rem/1.6 Archivo,Arial,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem 1.75rem;padding:.75rem 1rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav a{text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+nav .btn{padding:.4rem 1rem;font-size:.9rem}
+section,footer{scroll-margin-top:4.5rem}
+main,footer{max-width:920px;margin:auto;padding:0 clamp(1.25rem,5vw,4rem)}
+a{color:inherit;text-underline-offset:6px;overflow-wrap:anywhere}
+:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+h1{font-size:clamp(2.2rem,6.5vw,4.75rem);font-weight:850;font-stretch:80%;line-height:.92;text-transform:uppercase;padding-top:clamp(2rem,6vw,4rem)}
+h1 span{display:block}
+.role{color:var(--mute);font-size:clamp(1.1rem,2vw,1.5rem);margin-top:1rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center;padding:2.5rem 0 4rem}
+.photo{position:relative;aspect-ratio:4/5;display:grid;place-items:center}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse at 50% 45%,#000 52%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 45%,#000 52%,transparent 72%)}
+.photo p{color:var(--mute)}
+.btn{display:inline-block;background:var(--bg);color:var(--fg);border:1px solid var(--fg);padding:.85rem 1.6rem;font:600 1rem Archivo,Arial,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.change{position:absolute;bottom:1rem;opacity:0;transition:opacity .2s,background .2s,color .2s}
+.photo:hover .change,.change:focus-visible{opacity:1}
+@media(hover:none){.change{opacity:1}}
+.skills{font:300 clamp(1.4rem,2.6vw,2rem)/1.55 Newsreader,Georgia,serif}
+.work{display:inline-block;margin-top:2.5rem;font-size:1.1rem}
+section{border-top:1px solid var(--line);padding:4rem 0}
+h2{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;font-stretch:80%;margin-bottom:2.5rem}
+dl{display:grid;grid-template-columns:1fr 1fr;column-gap:4rem}
+dl div{border-bottom:1px solid var(--line);padding:1.25rem 0}
+dt{color:var(--mute);font-size:.9rem}
+dd{font:400 1.3rem/1.5 Newsreader,Georgia,serif;overflow-wrap:anywhere}
+.wide{grid-column:1/-1}
+.lead{font:300 1.4rem/1.6 Newsreader,Georgia,serif;max-width:40rem;margin-bottom:2rem}
+.row{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center}
+.link{background:none;border:0;color:var(--mute);font:inherit;text-decoration:underline;text-underline-offset:6px;cursor:pointer}
+#status{color:var(--mute);margin-top:1rem;min-height:1.6em}
+footer{border-top:1px solid var(--line);padding-top:5rem;padding-bottom:3rem}
+footer h2{text-transform:uppercase;font-size:clamp(1.8rem,5vw,4rem)}
+footer .row{font-size:1.1rem}
+@media(max-width:720px){.cols,dl{grid-template-columns:1fr}.cols{padding-bottom:4rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--accent:linear-gradient(100deg,#a5b4fc,#d8b4fe 50%,#5eead4)}
+html{background:#0b0d1f}
+body{background:linear-gradient(160deg,#0b0d1f 0%,#1c1033 35%,#08192b 68%,#06201c 100%)}
+nav,body::before{background:#0b0d1f}
+nav{background:linear-gradient(90deg,#0b0d1f,#1c1033,#08192b)}
+h1 span,footer h2{background:var(--accent);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 span{width:fit-content}
+.btn{background:var(--accent);color:#0b0d1f;border:0;transition:filter .2s}
+.btn:hover{background:var(--accent);color:#0b0d1f;filter:brightness(1.12)}
+.sheet{border:1px solid var(--line);border-radius:12px;background:#ffffff0a;padding:clamp(1.25rem,5vw,3rem);margin-bottom:2rem}
+.sheet h3{font-size:1.8rem}
+.item{display:grid;grid-template-columns:9rem 1fr;gap:1rem;border-top:1px solid var(--line);padding-top:1.25rem;margin-top:1.25rem}
+@media(max-width:600px){.item{grid-template-columns:1fr;gap:.25rem}}
+[hidden]{display:none!important}
+nav a[aria-current]{text-decoration:underline}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+<a href="#top">Home</a>
+<a href="#bio">Biodata</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+<button class="btn" id="navDownload">Download Resume</button>
+</nav>
+<main id="top">
+<header>
+<h1><span>Bhoomika</span> <span>Rajpurohit</span></h1>
+<p class="role">Software Engineer</p>
+<div class="cols">
+<div class="photo">
+<p id="empty">Your portrait goes here</p>
+<img id="portrait" alt="Portrait of Bhoomika Rajpurohit" hidden>
+<button class="btn change" id="changeBtn">Change Photo</button>
+<input type="file" id="photoInput" accept="image/*" hidden>
+</div>
+<div>
+<p class="skills">Python / Java / C++<br>Artificial Intelligence / Data Analytics<br>Web Development / Management<br>Leadership</p>
+<a class="work" href="#contact">Work with Me</a>
+</div>
+</div>
+</header>
+
+<section aria-labelledby="bio">
+<h2 id="bio">Biodata</h2>
+<dl>
+<div><dt>Full Name</dt><dd>Bhoomika Rajpurohit</dd></div>
+<div><dt>Date of Birth</dt><dd>05/03/2026</dd></div>
+<div><dt>Location</dt><dd>Belgaum, Karnataka, India</dd></div>
+<div><dt>Languages Known</dt><dd>English, Hindi, Rajasthani, Spanish, Gujarati</dd></div>
+<div class="wide"><dt>Education</dt><dd>B.E. in Computer Science Engineering (3rd Year), Maratha Mandal's Engineering College</dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+918073186994">+91 80731 86994</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:Rajpurohitbhoomika385@gmail.com">Rajpurohitbhoomika385@gmail.com</a></dd></div>
+<div class="wide"><dt>Interests &amp; Hobbies</dt><dd>Dancing, Singing, Football, Cricket, Cooking, Writing, Communication Skills, Traveling, Foodie, Photography</dd></div>
+</dl>
+</section>
+
+<section id="resume" aria-labelledby="res">
+<h2 id="res">Resume</h2>
+<div class="sheet"><h3>Bhoomika Rajpurohit</h3><p>Software Engineer</p><p><a href="mailto:Rajpurohitbhoomika385@gmail.com">Rajpurohitbhoomika385@gmail.com</a><br><a href="tel:+918073186994">+91 80731 86994</a></p><div class="item"><h4>Education</h4><p>B.E. in Computer Science Engineering (3rd Year)<br>Maratha Mandal's Engineering College, Belgaum</p></div><div class="item"><h4>Skills</h4><p>Python, Java, C++<br>Artificial Intelligence, Data Analytics<br>Web Development, Management, Leadership</p></div><div class="item"><h4>Languages</h4><p>English, Hindi, Rajasthani, Spanish, Gujarati</p></div><div class="item"><h4>Interests</h4><p>Dancing, Singing, Football, Cricket, Cooking, Writing, Communication Skills, Traveling, Foodie, Photography</p></div></div>
+<div class="row">
+<button class="btn" id="download">Download Resume</button>
+<button class="link" id="attach">Attach a PDF résumé</button>
+<input type="file" id="pdfInput" accept="application/pdf" hidden>
+</div>
+<p id="status" role="status"></p>
+</section>
+</main>
+
+<footer id="contact">
+<h2>Bhoomika Rajpurohit</h2>
+<div class="row">
+<a href="mailto:Rajpurohitbhoomika385@gmail.com">Rajpurohitbhoomika385@gmail.com</a>
+<a href="tel:+918073186994">+91 80731 86994</a>
+<a href="https://www.linkedin.com/in/bhoomika-rajpurohit-b892a4358?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+function show(src){ $('portrait').src = src; $('portrait').hidden = false; $('empty').hidden = true; }
+try { const s = localStorage.getItem('portrait'); if (s) show(s); } catch (e) {}
+$('changeBtn').onclick = () => $('photoInput').click();
+$('photoInput').onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  const url = URL.createObjectURL(f), img = new Image();
+  img.onload = () => {
+    const k = Math.min(1, 1200 / Math.max(img.width, img.height));
+    const c = document.createElement('canvas');
+    c.width = img.width * k; c.height = img.height * k;
+    const x = c.getContext('2d');
+    x.fillStyle = '#0b0d1f'; x.fillRect(0, 0, c.width, c.height);
+    x.drawImage(img, 0, 0, c.width, c.height);
+    const data = c.toDataURL('image/jpeg', .88);
+    show(data);
+    try { localStorage.setItem('portrait', data); } catch (e) {}
+    URL.revokeObjectURL(url);
+  };
+  img.src = url;
+};
+
+let attached = null;
+$('attach').onclick = () => $('pdfInput').click();
+$('pdfInput').onchange = e => {
+  attached = e.target.files[0] || null;
+  $('status').textContent = attached ? 'Attached ' + attached.name + '. It stays until you reload the page.' : '';
+};
+
+function summaryPdf(){
+  const lines = [
+    [22,'BHOOMIKA RAJPUROHIT'],[12,'Software Engineer'],
+    [10,'Belgaum, Karnataka, India  |  +91 80731 86994'],
+    [10,'Rajpurohitbhoomika385@gmail.com'],
+    [10,'linkedin.com/in/bhoomika-rajpurohit-b892a4358'],
+    [14,'Education'],[11,'B.E. in Computer Science Engineering (3rd Year)'],[11,"Maratha Mandal's Engineering College"],
+    [14,'Skills'],[11,'Python, Java, C++'],[11,'Artificial Intelligence, Data Analytics'],[11,'Web Development, Management, Leadership'],
+    [14,'Languages'],[11,'English, Hindi, Rajasthani, Spanish, Gujarati'],
+    [14,'Interests'],[11,'Dancing, Singing, Football, Cricket, Cooking, Writing,'],[11,'Communication Skills, Traveling, Foodie, Photography']
+  ];
+  let y = 790, body = '';
+  for (const [size, text] of lines) {
+    y -= size === 14 ? 34 : size + 8;
+    body += `BT /F1 ${size} Tf 56 ${y} Td (${text.replace(/[\\()]/g, '\\$&')}) Tj ET\n`;
+  }
+  const objs = ['<</Type/Catalog/Pages 2 0 R>>','<</Type/Pages/Kids[3 0 R]/Count 1>>',
+    '<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 4 0 R>>>>/Contents 5 0 R>>',
+    '<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>',
+    `<</Length ${body.length}>>\nstream\n${body}endstream`];
+  let pdf = '%PDF-1.4\n'; const off = [];
+  objs.forEach((o, i) => { off.push(pdf.length); pdf += `${i+1} 0 obj\n${o}\nendobj\n`; });
+  const xref = pdf.length;
+  pdf += `xref\n0 6\n0000000000 65535 f \n` + off.map(n => String(n).padStart(10,'0') + ' 00000 n \n').join('');
+  pdf += `trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n${xref}\n%%EOF`;
+  return new Blob([pdf], {type:'application/pdf'});
+}
+
+$('navDownload').onclick = () => { location.hash = 'resume'; $('download').click(); };
+const hosted = window.claude && window.claude.use;
+const saver = hosted ? window.claude.use('downloads') : Promise.resolve(null);
+$('download').onclick = async () => {
+  const data = attached || summaryPdf();
+  const filename = attached ? attached.name : 'Bhoomika-Rajpurohit-Resume.pdf';
+  try {
+    if (hosted) {
+      const d = await saver;
+      if (!d) { $('status').textContent = 'Downloads aren’t available in this view.'; return; }
+      await d.save({filename, data});
+    } else {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(data); a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+  } catch (e) { $('status').textContent = 'The résumé wasn’t saved. Select Download Resume to try again.'; }
+};
+
+function route(){
+  const h = location.hash.slice(1), r = h === 'resume';
+  document.querySelector('header').hidden = r;
+  document.querySelector('[aria-labelledby="bio"]').hidden = r;
+  $('resume').hidden = !r;
+  document.querySelectorAll('nav a').forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + (h || 'top')));
+  const t = $(h); if (r) scrollTo(0, 0); else if (t) t.scrollIntoView();
+}
+addEventListener('hashchange', route); route();
+</script>
+</body>
+</html>
